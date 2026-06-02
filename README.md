@@ -7,9 +7,9 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-active-success.svg)
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
-### 👋 Système de Bienvenue
+### Système de Bienvenue
 - Messages de bienvenue personnalisables avec embeds
 - Messages de départ automatiques
 - Attribution automatique de rôles aux nouveaux membres
@@ -17,7 +17,7 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Avatar du membre affiché dans les messages
 - **Commandes:** `/setwelcome`, `/welcomemsg`, `/setleavemsg`
 
-### 📈 Système de Leveling
+### Système de Leveling
 - Gain d'XP basé sur l'activité (messages)
 - Système de niveaux progressif avec formule exponentielle
 - Classement du serveur avec médailles pour le top 3
@@ -25,7 +25,7 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Cooldown anti-spam (60 secondes)
 - **Commandes:** `/rank`, `/leaderboard`
 
-### 💰 Système d'Économie
+### Système d'Économie
 - Monnaie virtuelle du serveur (coins)
 - Système de portefeuille et banque séparés
 - Récompenses quotidiennes (`/daily`) avec bonus aléatoires
@@ -38,16 +38,16 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Catalogue d'items par catégories (Apparence, Divertissement, Utilitaire, Surprise)
 - **Rôles colorés:** Rouge (300), Bleu (300), VIP (1000)
 - **Effets visuels animés:**
-  - 🌈 Vague Arc-en-ciel (75 coins)
-  - ☄️ Pluie de Météores (150 coins)
-  - 🌌 Aurore Boréale (200 coins)
+  - Vague Arc-en-ciel (75 coins)
+  - Pluie de Météores (150 coins)
+  - Aurore Boréale (200 coins)
 - **Boosts:** XP Boost 24h (400), Daily Boost (500)
 - **Boîte Mystère:** 100-500 coins ou item rare (200)
 - Interface avec boutons interactifs
 - **Commandes:** `/shop`, `/buy`, `/iteminfo`, `/items`
 - **Admin:** `/additem`, `/removeitem`, `/shopconfig`
 
-### 🎰 Système de Casino
+### Système de Casino
 - **Blackjack:** Jeu classique avec croupier
 - **Coinflip:** Pile ou face avec mises
 - **Dice:** Lancer de dés avec multiplicateurs
@@ -55,7 +55,7 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Système de gains/pertes équilibré
 - **Commandes:** `/casino`, `/blackjack`, `/coinflip`, `/dice`, `/mystats`, `/cancelgame`
 
-### 🎫 Système de Tickets
+### Système de Tickets
 - Création de tickets de support via panel interactif
 - Salons privés automatiques (`ticket-{username}`)
 - Boutons de gestion (Fermer, Ajouter utilisateur)
@@ -63,7 +63,7 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Limite: 1 ticket par utilisateur à la fois
 - **Commandes:** `/ticket-panel`, `/tickets`, `/ticket-close`
 
-### 🛡️ Modération Complète
+### Modération Complète
 - **Sanctions:** Ban, Kick, Mute (temporaire), Warn
 - Système de mute avec rôle automatique et démute programmé
 - Nettoyage de messages (bulk delete) avec filtrage par utilisateur
@@ -71,35 +71,35 @@ Un bot Discord multifonction professionnel avec système de bienvenue, leveling,
 - Raisons enregistrées pour chaque action
 - **Commandes:** `!ban`, `!kick`, `!mute`, `!unmute`, `!warn`, `!clear`, `!unban`
 
-### 🎮 Commandes Fun
+### Commandes Fun
 - **Images aléatoires:** Chat (`/cat`), Chien (`/dog`)
 - **Jeux:** 8ball (`/8ball`), Pile ou Face (`/flip`)
 - **Utilitaires fun:** Love Calculator (`/lovecalc`), Choix aléatoire (`/chooserandom`)
 - **Divertissement:** Blagues (`/joke`), Faits aléatoires (`/fact`)
 - **Sondages:** Création de polls avec réactions (`/poll`)
 
-### 🔧 Utilitaires
+### Utilitaires
 - Informations serveur détaillées (`/serverinfo`)
 - Profil utilisateur complet avec badges Discord (`/userinfo`)
 - Avatar en haute résolution (`/avatar`)
 - Latence bot et API (`/ping`)
 - **Commandes prefix ET slash disponibles**
 
-### ⚙️ Administration
+### Administration
 - Rechargement de cogs à chaud (`/reload`)
 - Chargement/déchargement de modules (`/load`, `/unload`)
 - Synchronisation des slash commands (`/sync`)
 - Liste des serveurs où le bot est présent (`/guilds`)
 - Quitter un serveur spécifique (`/leave`)
 
-## 📊 Statistiques
+## Statistiques
 
 - **16 commandes prefix** (compatibilité legacy)
 - **46 slash commands** (interface moderne)
 - **11 catégories** de fonctionnalités
 - **3 bases de données** (économie, leveling, tickets)
 
-## 🚀 Installation
+## Installation
 
 ### Prérequis
 - Python 3.10 ou supérieur
@@ -150,9 +150,9 @@ DATABASE_PATH=data/guildgreeter.db
 python main.py
 ```
 
-Le bot devrait maintenant être en ligne ! ✅
+Le bot devrait maintenant être en ligne !
 
-## 🔧 Configuration Discord
+## Configuration Discord
 
 ### 1. Créer l'application Discord
 
@@ -163,15 +163,15 @@ Le bot devrait maintenant être en ligne ! ✅
 ### 2. Créer le bot
 
 1. Dans l'onglet "Bot", cliquez sur "Add Bot"
-2. Copiez le token (⚠️ Ne le partagez JAMAIS)
+2. Copiez le token ( !!! Ne le partagez JAMAIS)
 3. Collez-le dans votre fichier `.env`
 
 ### 3. Activer les Privileged Gateway Intents
 
 Dans l'onglet "Bot", activez :
-- ✅ **Presence Intent**
-- ✅ **Server Members Intent**
-- ✅ **Message Content Intent**
+- **Presence Intent**
+- **Server Members Intent**
+- **Message Content Intent**
 
 ### 4. Inviter le bot
 
@@ -185,7 +185,7 @@ https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2770257
 - Administrator (8) pour un fonctionnement optimal
 - Ou permissions spécifiques : Manage Roles, Manage Channels, Ban Members, Kick Members, Manage Messages, etc.
 
-## 📖 Guide d'Utilisation
+## Guide d'Utilisation
 
 ### Commandes de Base
 
@@ -213,10 +213,10 @@ https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2770257
 /setwelcome #bienvenue
 
 # 2. Personnaliser le message de bienvenue
-/welcomemsg Bienvenue {user} sur {server} ! Nous sommes {count} membres 🎉
+/welcomemsg Bienvenue {user} sur {server} ! Nous sommes {count} membres
 
 # 3. Configurer le message de départ
-/setleavemsg Au revoir {user}... 😢
+/setleavemsg Au revoir {user}...
 
 # 4. Créer le panel de tickets
 /ticket-panel
@@ -257,7 +257,7 @@ https://discord.com/api/oauth2/authorize?client_id=CLIENT_ID&permissions=2770257
 /dice 100
 ```
 
-## 🗂️ Structure du Projet
+## Structure du Projet
 
 ```
 guildgreeter/
@@ -302,7 +302,7 @@ guildgreeter/
     └── helpers.py        # Fonctions d'aide
 ```
 
-## 🎨 Personnalisation
+## Personnalisation
 
 ### Modifier les couleurs des embeds
 
@@ -326,7 +326,7 @@ Utilisez la commande admin :
 /additem <item_id> <name> <price> <description> <category> <type>
 
 # Exemple :
-/additem role_vert "🟢 Rôle Vert" 300 "Rôle vert permanent" appearance role
+/additem role_vert "Rôle Vert" 300 "Rôle vert permanent" appearance role
 ```
 
 ### Modifier les récompenses quotidiennes
@@ -338,15 +338,15 @@ Utilisez la commande admin :
 base_reward = random.randint(100, 500)  # Modifiez ces valeurs
 ```
 
-## 🧪 Tests
+## Tests
 
 ### Test Manuel Complet
 
 Suivez le guide détaillé dans `test_manual.md` qui couvre :
-- ✅ 62 commandes à tester
-- ✅ Cas d'erreur
-- ✅ Tests de performance
-- ✅ Tableau de bugs
+- 62 commandes à tester
+- Cas d'erreur
+- Tests de performance
+- Tableau de bugs
 
 ### Lancer les Tests Rapides
 
@@ -366,7 +366,7 @@ Suivez le guide détaillé dans `test_manual.md` qui couvre :
 /shop
 ```
 
-## 🐛 Dépannage
+## Dépannage
 
 ### Le bot ne se connecte pas
 
@@ -383,7 +383,7 @@ Suivez le guide détaillé dans `test_manual.md` qui couvre :
 ### Erreur de base de données
 
 ```bash
-# Supprimer la base de données (⚠️ perte de données)
+# Supprimer la base de données ( !!! perte de données)
 rm data/bot.db
 
 # Relancer le bot (recrée automatiquement)
@@ -394,19 +394,19 @@ python main.py
 
 Vérifiez que le Message Content Intent est activé dans le Developer Portal.
 
-## 📝 Changelog
+## Changelog
 
 ### Version 1.0.0 (2026-01-21)
-- ✨ Système d'économie complet avec transferts
-- 🛒 Boutique interactive avec effets animés
-- 🎰 Casino avec blackjack, coinflip, dice
-- 📈 Système de leveling amélioré
-- 🎫 Système de tickets
-- 🛡️ Modération complète
-- 🎨 Système d'embeds standardisé
-- 📊 46 slash commands + 16 prefix commands
+- Système d'économie complet avec transferts
+- Boutique interactive avec effets animés
+- Casino avec blackjack, coinflip, dice
+- Système de leveling amélioré
+- Système de tickets
+- Modération complète
+- Système d'embeds standardisé
+- 46 slash commands + 16 prefix commands
 
-## 🔮 Roadmap
+## Roadmap
 
 ### Prochaines fonctionnalités
 - [ ] Dashboard web pour configuration
@@ -425,13 +425,13 @@ Vérifiez que le Message Content Intent est activé dans le Developer Portal.
 - [ ] API REST pour stats externes
 - [ ] Support multi-langues
 
-## 📜 Licence
+## Licence
 
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 **En résumé :** Vous pouvez utiliser, modifier et distribuer ce code librement, mais sans garantie.
 
-## 🤝 Contribution
+## Contribution
 
 Les contributions sont les bienvenues ! Pour contribuer :
 
@@ -449,14 +449,14 @@ Les contributions sont les bienvenues ! Pour contribuer :
 - Utilisez le système d'embeds standardisé (`core/embeds.py`)
 - Ajoutez des logs appropriés pour le debugging
 
-## 📧 Support
+## Support
 
-- 📖 **Documentation complète :** [Wiki](hhttps://github.com/KevsRaza/GuildGreeter/wiki)
-- 🐛 **Signaler un bug :** [Issues](https://github.com/KevsRaza/GuildGreeter/issues)
-- 💬 **Serveur Discord :** [Rejoindre](https://discord.gg/1441412296927740035)
-- 📧 **Email :** krazafindralanto@gmail.com
+- **Documentation complète :** [Wiki](hhttps://github.com/KevsRaza/GuildGreeter/wiki)
+- **Signaler un bug :** [Issues](https://github.com/KevsRaza/GuildGreeter/issues)
+- **Serveur Discord :** [Rejoindre](https://discord.gg/1441412296927740035)
+- **Email :** krazafindralanto@gmail.com
 
-## 🙏 Remerciements
+## Remerciements
 
 Ce projet utilise les librairies suivantes :
 
@@ -466,15 +466,15 @@ Ce projet utilise les librairies suivantes :
 
 Merci à la communauté Discord.py pour leur aide et documentation !
 
-## 👨‍💻 Auteur
+## Auteur
 
-Créé avec ❤️ par KevsRAZA
+Créé par KevsRAZA
 
 - GitHub: [@KevsRaza](https://github.com/KevsRaza/GuildGreeter)
 - Discord: lordteka
 
 ---
 
-⭐ **Si ce projet vous plaît, n'hésitez pas à lui donner une étoile !** ⭐
+**Si ce projet vous plaît, n'hésitez pas à lui donner une étoile !**
 
-*Dernière mise à jour : 21 janvier 2026*
+*Dernière mise à jour : 02 juin 2026*
